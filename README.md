@@ -111,6 +111,8 @@ Records designed so that a later reader can tell whether they were tampered with
 | [proofbundle](https://github.com/b7n0de/proofbundle) | Signed, portable receipts for AI evaluations and reviews. Verify offline which key signed the evidence and whether it has changed, without access to the original system (Ed25519 over canonical JSON, RFC 6962 Merkle inclusion, optional SD-JWT selective disclosure, in-toto statement export). **Boundary:** establishes evidence integrity, not whether the result is correct or the evaluation sound | MIT | 2 | 2026-09-20 |
 | [centrol](https://github.com/baitelmal/centrol) | Local flight recorder for coding agents: tool calls, file mutations and shell commands go to a hash-chained ledger the agent has no write path to; `centrol-verify` is a separate binary that re-derives the hash rule offline without importing the writer's code | Apache-2.0 | 2 | 2026-10-19 |
 
+| [VOW](https://github.com/junjunfantasy/vow-protocol) | Public research archive of SHA256-linked chain records ([chain.json](https://github.com/junjunfantasy/vow-protocol/blob/main/chain/chain.json)) and trust-boundary test vectors; does **not** independently verify a buyer's real business outcomes | NOASSERTION | 0 | 2026-12-09 |
+
 ## Output verification
 
 Checking the claim against the source, rather than asking a model whether it looks fine.
