@@ -144,6 +144,7 @@ Putting a number on it before it reaches a user.
 | [agent-runtime-integrity-bench](https://github.com/tonydzi/agent-runtime-integrity-bench) † | Deterministic fault-injection scenarios run against real SDKs, distilled from production incidents | MIT | 0 | 2026-08-14 |
 | [ARQUÍA-EVAL-001 v0.1.2](https://github.com/argensite/arquia-eval-001/releases/tag/v0.1.2) | Offline synthetic tests for permission revocation between tool dispatch and effect commit, with JSON reports, exit statuses, negative-control failures and SHA-256 provenance records | MIT | 0 | 2026-11-20 |
 | [Agent Retry Rodeo](https://github.com/RishabhPande/agent-retry-rodeo) | saved JSON traces, final-state assertions, completion-claim checks and replay/compare reports | MIT | 0 | 2026-11-07 |
+| [evalvcr](https://github.com/evalvcr/evalvcr) | Scrubbed JSON interaction cassettes (`evalvcr.cassette.v1`) with JCS SHA-256 fingerprints, scored `evalvcr.report.v1` JSON reports, field-level drift diffs, and SARIF 2.1.0 findings from 9 deterministic security guards; **Boundary:** strict replay does not test live model changes or replace periodic live-model evals | MIT | 3 | 2026-12-09 |
 
 ## Observability and tracing
 
