@@ -98,6 +98,7 @@ Authorization lives outside the model loop: the model proposes, something else d
 | [SourceryKit](https://github.com/ProvablyAI/sourcerykit) | Hooks the HTTP layer: logs every outbound call and blocks anything off the trusted-endpoint allowlist | NOASSERTION | 18 | 2026-08-12 |
 | [Shani](https://github.com/kmori-source/shani) | Signed Authorized Decision Object per decision, with replay prevention and a human-in-the-loop approval path | NOASSERTION | 0 | 2026-06-25 |
 | [keelyard](https://github.com/akobirjontulqinovfuture/keelyard) | A Stop hook blocks Claude Code, Codex and OpenCode from finishing until a passing test run is recorded after the last edit; the recorded run, the proof report, and file snapshots in `.keelyard/shadow.git` are the inspectable artifacts. **Boundary:** proof is only as good as the test suite (changing an expected value is not caught); snapshots hold files only, not databases or deploys; it is not a sandbox | Apache-2.0 | 8 | 2026-12-07 |
+| [claude-code-vernier](https://github.com/admin-aicapitalist/claude-code-vernier) | A PreToolUse hook forecasts a Claude Code subagent's cost before it starts and asks the user first when it would push the plan's five-hour or weekly window past a set share, or a session past a USD cap; every estimate and decision is a line in a local `log.jsonl`, and each finished run leaves a record of its forecast next to the tokens it used | MIT | 1 | 2026-12-12 |
 
 ## Evidence and attestation
 
