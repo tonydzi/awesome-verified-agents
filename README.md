@@ -113,6 +113,7 @@ Records designed so that a later reader can tell whether they were tampered with
 | [centrol](https://github.com/baitelmal/centrol) | Local flight recorder for coding agents: tool calls, file mutations and shell commands go to a hash-chained ledger the agent has no write path to; `centrol-verify` is a separate binary that re-derives the hash rule offline without importing the writer's code | Apache-2.0 | 2 | 2026-10-19 |
 
 | [VOW](https://github.com/junjunfantasy/vow-protocol) | Public research archive of SHA256-linked chain records ([chain.json](https://github.com/junjunfantasy/vow-protocol/blob/main/chain/chain.json)) and trust-boundary test vectors; does **not** independently verify a buyer's real business outcomes | NOASSERTION | 0 | 2026-12-09 |
+| [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) | Offline checks of evidence archives, detached attestations, and OpenTimestamps proof bindings for AI executions. | Apache-2.0 | 0 | 2026-12-14 |
 
 ## Output verification
 
