@@ -164,6 +164,7 @@ You cannot verify what you cannot see.
 | [openllmetry](https://github.com/traceloop/openllmetry) | OpenTelemetry-based instrumentation, so agent traces land in the tooling you already run | Apache-2.0 | 7378 | 2026-08-10 |
 | [agent-qa](https://vostride.com) ([source](https://github.com/vostride/agent-qa)) | Web, Android and iOS QA runs retain verdicts, step outcomes, screenshots and evidence documents; memidex memory and reviewable self-improvement preserve working procedures. **Boundary:** the artifacts cover the recorded journey only; they do not certify the whole application as bug-free | FSL-1.1-ALv2 | 855 | 2026-11-07 |
 | [Tale](https://github.com/tale-project/tale) | Agent-workspace automation runs retain node status, resolved inputs/outputs and connector-write effects for inspection. **Boundary:** records can expire or be deleted and do not independently prove delivery to an external service | MIT | 32 | 2026-10-08 |
+| [Kaeso](https://github.com/logicplanes/kaeso) | Request logs retain each gateway call. **Boundary:** a log shows the call and its budget result, not whether the model answer is correct | MIT | 108 | 2026-12-27 |
 
 ## Self-assessment
 
