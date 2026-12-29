@@ -152,6 +152,7 @@ Putting a number on it before it reaches a user.
 | [Agent Retry Rodeo](https://github.com/RishabhPande/agent-retry-rodeo) | saved JSON traces, final-state assertions, completion-claim checks and replay/compare reports | MIT | 0 | 2026-11-07 |
 | [evalvcr](https://github.com/evalvcr/evalvcr) | Scrubbed JSON interaction cassettes (`evalvcr.cassette.v1`) with JCS SHA-256 fingerprints, scored `evalvcr.report.v1` JSON reports, field-level drift diffs, and SARIF 2.1.0 findings from 9 deterministic security guards; **Boundary:** strict replay does not test live model changes or replace periodic live-model evals | MIT | 3 | 2026-12-09 |
 | [Verified Done](https://github.com/camerontjs-dot/verified-done#try-your-coding-agent-on-one-task) | Local coding-agent eval emits a JSON receipt with a behavior verdict, out-of-scope file changes, and a separately recorded completion claim. **Boundary:** the receipt covers the configured task and grader, not general agent reliability | MIT | 0 | 2026-11-13 |
+| [ComputeProof](https://github.com/robertwmccarty/computeproof-) | Dependency-free local deterministic reuse and fixed-sample early rejection; emits JSON ledgers, comparison reports and [synthetic gate benchmark](https://github.com/robertwmccarty/computeproof-/blob/bbe32fd00acd795752713476b75d9b9a46b5afb2/benchmarks/fixed-gate.json). **Boundary:** not a proof of live LLM equivalence, external execution or billing savings. | MIT | 0 | 2026-12-01 |
 
 ## Observability and tracing
 
